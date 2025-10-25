@@ -1,0 +1,67 @@
+{
+  "videos": [
+    {
+      "name": "example-1",
+      "input": "input1.mp4",
+      "video": {
+        "codec": "HEVC_NVENC",
+        "bitrate": "12M",
+        "preset": "slow",
+        "profile": "main",
+        "pixelFormat": "yuv420p",
+        "bframes": 3,
+        "refs": 2,
+        "watermark": {
+          "text": "© 2024 My Company",
+          "position": "bottom-right",
+          "fontSizePercent": 5,
+          "margin": 2
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "192k"
+      }
+    },
+    {
+      "name": "example-2",
+      "input": "input2.mp4",
+      "video": {
+        "codec": "HEVC_NVENC",
+        "bitrate": "15M",
+        "preset": "slow",
+        "profile": "main10",
+        "pixelFormat": "yuv420p10le",
+        "quality": 23,
+        "watermark": {
+          "text": "High Quality",
+          "position": "top-left",
+          "fontSizePercent": 4,
+          "margin": 3
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "256k"
+      }
+    },
+    {
+      "name": "example-3-no-watermark",
+      "input": "input3.mp4",
+      "video": {
+        "codec": "H264_NVENC",
+        "bitrate": "8M",
+        "preset": "medium",
+        "profile": "high"
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "192k"
+      }
+    }
+  ],
+  "outputDir": "./output",
+  "outputFormat": "mp4",
+  "includeTimestamp": true
+}
+

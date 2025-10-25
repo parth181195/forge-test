@@ -1,10 +1,16 @@
 {
   "name": "forge-test",
   "version": "1.0.0",
-  "description": "",
+  "description": "Test project for ffmpeg-forge batch video conversion",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "convert": "node batch-convert.js",
+    "generate": "node generate-and-convert.js",
+    "benchmark": "node benchmark.js",
+    "benchmark:quick": "node benchmark.js benchmark-quick.json",
+    "benchmark:full": "node benchmark.js benchmark-full.json",
+    "test": "node index.js"
   },
   "private": true,
   "dependencies": {

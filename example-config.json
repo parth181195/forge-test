@@ -1,0 +1,136 @@
+{
+  "videos": [
+    {
+      "name": "720p-high-quality",
+      "generate": true,
+      "generateOptions": {
+        "duration": 15,
+        "size": "1280x720",
+        "fps": 30
+      },
+      "video": {
+        "codec": "HEVC_NVENC",
+        "bitrate": "8M",
+        "preset": "slow",
+        "profile": "main",
+        "pixelFormat": "yuv420p",
+        "bframes": 3,
+        "refs": 2,
+        "keyframeInterval": 250,
+        "watermark": {
+          "text": "© 2024 Test Video 720p",
+          "position": "bottom-right",
+          "fontSizePercent": 5,
+          "margin": 2
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "192k"
+      }
+    },
+    {
+      "name": "1080p-ultra-quality",
+      "generate": true,
+      "generateOptions": {
+        "duration": 20,
+        "size": "1920x1080",
+        "fps": 30
+      },
+      "video": {
+        "codec": "HEVC_NVENC",
+        "quality": 23,
+        "preset": "slow",
+        "profile": "main",
+        "pixelFormat": "yuv420p",
+        "bframes": 4,
+        "refs": 3,
+        "keyframeInterval": 300,
+        "watermark": {
+          "text": "1080p High Quality",
+          "position": "top-left",
+          "fontSizePercent": 4,
+          "margin": 3
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "256k"
+      }
+    },
+    {
+      "name": "480p-fast",
+      "generate": true,
+      "generateOptions": {
+        "duration": 10,
+        "size": "854x480",
+        "fps": 24
+      },
+      "video": {
+        "codec": "H264_NVENC",
+        "bitrate": "3M",
+        "preset": "fast",
+        "profile": "main",
+        "watermark": {
+          "text": "480p Fast Encode",
+          "position": "center",
+          "fontSizePercent": 6
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "128k"
+      }
+    },
+    {
+      "name": "4k-sample",
+      "generate": true,
+      "generateOptions": {
+        "duration": 10,
+        "size": "3840x2160",
+        "fps": 30
+      },
+      "video": {
+        "codec": "HEVC_NVENC",
+        "bitrate": "35M",
+        "preset": "slow",
+        "profile": "main",
+        "level": "5.1",
+        "bframes": 4,
+        "refs": 3,
+        "watermark": {
+          "text": "4K UHD Test",
+          "position": "bottom-left",
+          "fontSizePercent": 3,
+          "margin": 2
+        }
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "256k"
+      }
+    },
+    {
+      "name": "no-watermark",
+      "generate": true,
+      "generateOptions": {
+        "duration": 10,
+        "size": "1280x720",
+        "fps": 30
+      },
+      "video": {
+        "codec": "HEVC_NVENC",
+        "bitrate": "10M",
+        "preset": "medium"
+      },
+      "audio": {
+        "codec": "AAC",
+        "bitrate": "192k"
+      }
+    }
+  ],
+  "outputDir": "./output",
+  "outputFormat": "mp4",
+  "includeTimestamp": true
+}
+

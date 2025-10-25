@@ -1,0 +1,145 @@
+{
+  "benchmark": {
+    "name": "Full Encoding Benchmark",
+    "description": "Comprehensive CPU vs GPU encoding comparison across all resolutions and presets"
+  },
+  "testVideos": [
+    {
+      "name": "480p-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 30,
+        "size": "854x480",
+        "fps": 30
+      }
+    },
+    {
+      "name": "720p-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 60,
+        "size": "1280x720",
+        "fps": 30
+      }
+    },
+    {
+      "name": "1080p-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 60,
+        "size": "1920x1080",
+        "fps": 30
+      }
+    },
+    {
+      "name": "1080p-60fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 30,
+        "size": "1920x1080",
+        "fps": 60
+      }
+    },
+    {
+      "name": "4k-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 30,
+        "size": "3840x2160",
+        "fps": 30
+      }
+    }
+  ],
+  "encodingTests": [
+    {
+      "id": "cpu-h264-fast",
+      "description": "CPU H.264 Fast",
+      "codec": "H264",
+      "preset": "fast",
+      "bitrate": "5M"
+    },
+    {
+      "id": "cpu-h264-medium",
+      "description": "CPU H.264 Medium",
+      "codec": "H264",
+      "preset": "medium",
+      "bitrate": "5M"
+    },
+    {
+      "id": "cpu-h264-slow",
+      "description": "CPU H.264 Slow",
+      "codec": "H264",
+      "preset": "slow",
+      "bitrate": "5M"
+    },
+    {
+      "id": "cpu-h265-fast",
+      "description": "CPU H.265 Fast",
+      "codec": "H265",
+      "preset": "fast",
+      "bitrate": "4M"
+    },
+    {
+      "id": "cpu-h265-medium",
+      "description": "CPU H.265 Medium",
+      "codec": "H265",
+      "preset": "medium",
+      "bitrate": "4M"
+    },
+    {
+      "id": "cpu-h265-slow",
+      "description": "CPU H.265 Slow",
+      "codec": "H265",
+      "preset": "slow",
+      "bitrate": "4M"
+    },
+    {
+      "id": "gpu-h264-fast",
+      "description": "GPU H.264 Fast",
+      "codec": "H264_NVENC",
+      "preset": "fast",
+      "bitrate": "5M"
+    },
+    {
+      "id": "gpu-h264-medium",
+      "description": "GPU H.264 Medium",
+      "codec": "H264_NVENC",
+      "preset": "medium",
+      "bitrate": "5M"
+    },
+    {
+      "id": "gpu-h264-slow",
+      "description": "GPU H.264 Slow",
+      "codec": "H264_NVENC",
+      "preset": "slow",
+      "bitrate": "5M"
+    },
+    {
+      "id": "gpu-h265-fast",
+      "description": "GPU H.265 Fast",
+      "codec": "HEVC_NVENC",
+      "preset": "fast",
+      "bitrate": "4M"
+    },
+    {
+      "id": "gpu-h265-medium",
+      "description": "GPU H.265 Medium",
+      "codec": "HEVC_NVENC",
+      "preset": "medium",
+      "bitrate": "4M"
+    },
+    {
+      "id": "gpu-h265-slow",
+      "description": "GPU H.265 Slow",
+      "codec": "HEVC_NVENC",
+      "preset": "slow",
+      "bitrate": "4M"
+    }
+  ],
+  "outputDir": "./benchmark-results",
+  "keepIntermediateFiles": false,
+  "resultsFile": "full-results.json",
+  "csvFile": "full-results.csv",
+  "reportFile": "full-report.md"
+}
+

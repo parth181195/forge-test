@@ -1,0 +1,62 @@
+{
+  "benchmark": {
+    "name": "Quick Benchmark",
+    "description": "Fast comparison of GPU vs CPU encoding"
+  },
+  "testVideos": [
+    {
+      "name": "720p-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 15,
+        "size": "1280x720",
+        "fps": 30
+      }
+    },
+    {
+      "name": "1080p-30fps",
+      "generate": true,
+      "generateOptions": {
+        "duration": 30,
+        "size": "1920x1080",
+        "fps": 30
+      }
+    }
+  ],
+  "encodingTests": [
+    {
+      "id": "cpu-h264-medium",
+      "description": "CPU H.264 Medium",
+      "codec": "H264",
+      "preset": "medium",
+      "bitrate": "5M"
+    },
+    {
+      "id": "cpu-h265-medium",
+      "description": "CPU H.265 Medium",
+      "codec": "H265",
+      "preset": "medium",
+      "bitrate": "4M"
+    },
+    {
+      "id": "gpu-h264-medium",
+      "description": "GPU H.264 Medium",
+      "codec": "H264_NVENC",
+      "preset": "medium",
+      "bitrate": "5M"
+    },
+    {
+      "id": "gpu-h265-medium",
+      "description": "GPU H.265 Medium",
+      "codec": "HEVC_NVENC",
+      "preset": "medium",
+      "bitrate": "4M"
+    }
+  ],
+  "outputDir": "./benchmark-results",
+  "keepIntermediateFiles": false,
+  "resultsFile": "quick-results.json",
+  "csvFile": "quick-results.csv",
+  "reportFile": "quick-report.md"
+}
+
